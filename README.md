@@ -1,6 +1,6 @@
 - 👋 Hi, I’m @tkfrench
 - 👀 I’m interested in mathematics & biostatistics; machine learning, Python, R & AI
-- 🌱 Experience includes VP Adv. Clinical Analytics in the Seattle area
+- 🌱 Experience includes VP Adv. Clinical Analytics in the Seattle WA. area
 - 💞️ I’m looking to collaborate on ...
 - 📫 How to reach me ...
 
