@@ -1,5 +1,5 @@
 - 👋 Hi, I’m @tkfrench
-- 👀 I’m interested in mathematics & biostatistics, Python, R & AI
+- 👀 I’m interested in mathematics & biostatistics; machine learning, Python, R & AI
 - 🌱 Experience includes VP Adv. Clinical Analytics in the Seattle area
 - 💞️ I’m looking to collaborate on ...
 - 📫 How to reach me ...
